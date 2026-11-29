@@ -1,0 +1,9 @@
+# Kranföraren 3D – spela
+
+Ett kranspel i 3D, byggt i Godot 4.7.
+
+**Spela i webbläsaren:** https://tonyavsol.github.io/Kranforaren3D-spel/
+
+**Windows:** ladda ner `Kranforaren3D-windows.zip` under Releases, packa upp och dubbelklicka på `Kranforaren3D.exe`.
+
+Det här repot innehåller bara det färdiga spelet.
