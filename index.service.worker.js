@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796051651|6051402';
+const CACHE_VERSION = '1796073097|5991788';
 /** @type {string} */
 const CACHE_PREFIX = 'Kranföraren 3D-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
